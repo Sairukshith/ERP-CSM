@@ -1,0 +1,8 @@
+{
+  "name": "northstar-mini-erp-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dependency-free responsive Mini ERP + CRM operations portal.",
+  "scripts": { "start": "npx serve .", "dev": "npx serve ." },
+  "engines": { "node": ">=18" }
+}
